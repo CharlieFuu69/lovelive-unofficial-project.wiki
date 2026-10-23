@@ -18,7 +18,7 @@
 
 **3. Preguntas frecuentes.**
 >
->   * ¿En qué sistemas operativos puedo jugar y cuáles son los requisitos mínimos?
+>   * Sistemas operativos compatibles y requisitos mínimos de hardware.
 
 ---
 
@@ -42,4 +42,4 @@
 
 **3. FAQ.**
 >
->   * On which operating systems can I play, and what are the minimum requirements?
+>   * Compatible operating systems and minimum hardware requirements.
