@@ -8,7 +8,7 @@
 >   * 1.4. Afinidad de School Idols.
 >   * 1.5. Lista general de School Idols.
 >   * 1.6. Tienda de atuendos y fondos de pantalla.
->   * 1.7. [Live Shows](https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki/1A).
+>   * 1.7. [Live Shows](https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki/1%E2%80%907).
 >   * 1.8. Formación/Estrategia de Live Shows.
 >   * 1.9. Panel de Potenciadores.
 >   * 1.10. Zona de Entrenamiento.
