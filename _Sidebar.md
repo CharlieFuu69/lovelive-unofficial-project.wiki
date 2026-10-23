@@ -1,13 +1,13 @@
 **[Español]**
 
-**1. Interfaz del Menú de Inicio.**
+**1. Características principales.**
 >
->   * Live Shows.
 >   * Reclutamiento de School Idols.
 >   * Colección del jugador.
 >   * Afinidad de School Idols.
 >   * Menú de Tienda.
 >   * Menú de Gestión.
+>   * [Live Shows](https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki/1A).
 >   * Perfil del jugador.
 >   * Ajustes del juego.
 
