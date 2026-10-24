@@ -5,15 +5,16 @@
 >   * 1.1. [Navegación en el Menú de Inicio](https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki/1%E2%80%901).
 >   * 1.2. Reclutamiento de School Idols.
 >   * 1.3. Colección del jugador.
->   * 1.4. Afinidad de School Idols.
->   * 1.5. Lista general de School Idols.
->   * 1.6. Tienda de atuendos y fondos de pantalla.
->   * 1.7. [Live Shows](https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki/1%E2%80%907).
->   * 1.8. Formación/Estrategia de Live Shows.
->   * 1.9. Panel de Potenciadores.
->   * 1.10. Zona de Entrenamiento.
->   * 1.11. Perfil del jugador.
->   * 1.12. Ajustes del juego.
+>   * 1.4. Ítems e Inventario.
+>   * 1.5. Afinidad de School Idols.
+>   * 1.6. Lista general de School Idols.
+>   * 1.7. Tienda de atuendos y fondos de pantalla.
+>   * 1.8. [Live Shows](https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki/1%E2%80%908).
+>   * 1.9. Formación/Estrategia de Live Shows.
+>   * 1.10. Panel de Potenciadores.
+>   * 1.11. Zona de Entrenamiento.
+>   * 1.12. Perfil del jugador.
+>   * 1.13. Ajustes del juego.
 
 **2. Live Shows.**
 >
