@@ -35,7 +35,7 @@
 >   * 1.1. [Navigating the Home Menu](https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki/ENG1%E2%80%901).
 >   * 1.2. Recruiting School Idols.
 >   * 1.3. Player Collection.
->   * 1.4. Ítems e Inventario.
+>   * 1.4. Ítems and Inventory.
 >   * 1.5. School Idol Affinity.
 >   * 1.6. General School Idol List.
 >   * 1.7. Outfits and Wallpapers Shop.
