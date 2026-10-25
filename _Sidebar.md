@@ -3,7 +3,7 @@
 **1. General.**
 >
 >   * 1.1. [Navegación en el Menú de Inicio](https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki/ESP1%E2%80%901).
->   * 1.2. Reclutamiento de School Idols.
+>   * 1.2. [Reclutamiento de School Idols](https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki/ESP1%E2%80%902).
 >   * 1.3. Colección del jugador.
 >   * 1.4. Ítems e Inventario.
 >   * 1.5. Afinidad de School Idols.
