@@ -46,7 +46,7 @@ The HUD mainly contains statistics and buttons for general actions that lead to 
   This button opens the Booster Panel, where you can equip XP (Experience) and coin boosters. Once a booster is equipped, this button turns into a 30-minute countdown, which is how long a booster effect lasts in the game.
 
 > [!NOTE]
-> _For more details, visit this Wiki's **[General > Items and Inventory][inventory]** section._
+> _For more details, visit this Wiki's **[Management > Items and Inventory][inventory]** section._
 <br>
 
 * **1.3. STATISTICS HUD:**
@@ -120,7 +120,7 @@ Let's go through each of these buttons to understand what they do.
   At the beginning of the game, you should have chosen your favorite School Idol. If you did, here's some good news: you can increase your affinity with your favorite School Idol from this menu. When you open it, you can view your affinity level (and its tier); what's more, you can give gifts or head pats to increase your affinity.
 
 > [!NOTE]
-> _For more details, visit this Wiki's **[General > School Idol Affinity][affinity]** section._
+> _For more details, visit this Wiki's **[Management > School Idol Affinity][affinity]** section._
 <br>
 
 * **2.5. SHOP:**
@@ -143,12 +143,12 @@ Let's go through each of these buttons to understand what they do.
   The **"Formation"** button lets you manage Live Show formations, whether by reviewing the estimated statistics for a Live Show, replacing cards, or moving them to different slots in the strategy.
 
 > [!NOTE]
-> _For more details, visit this Wiki's **[General > Live Show Formation/Strategy][formation]** section._
+> _For more details, visit this Wiki's **[Management > Live Show Formation/Strategy][formation]** section._
 
   If you choose **"Training Area"**, the section where you can have your School Idols perform training sessions in various environments will open. These sessions help you obtain items to improve your cards' stats, or earn skills and boosters.
 
 > [!NOTE]
-> _For more details, visit this Wiki's **[General > Training Area][training]** section._
+> _For more details, visit this Wiki's **[Management > Training Zone][training]** section._
 
 ---
 
