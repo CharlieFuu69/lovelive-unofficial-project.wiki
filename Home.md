@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/c6070e6d-9ca0-4634-8e0b-574be692c810">
+  <img src="https://github.com/user-attachments/assets/e784b247-3bff-4f24-a18f-f8d078b156e4">
 </p>
 
 <h2 align = "center"> Centro de Ayuda | Help Center</h6>
