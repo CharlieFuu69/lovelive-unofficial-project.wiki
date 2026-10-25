@@ -32,18 +32,19 @@
 
 **1. Home Menu Interface.**
 >
->   * 1.1. Navigating the Home Menu.
+>   * 1.1. [Navigating the Home Menu](https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki/ENG1%E2%80%901).
 >   * 1.2. Recruiting School Idols.
 >   * 1.3. Player Collection.
->   * 1.4. School Idol Affinity.
->   * 1.5. General School Idol List.
->   * 1.6. Outfits and Wallpapers Shop.
->   * 1.7. [Live Shows](https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki/1A).
->   * 1.8. Live Show Formation/Strategy.
->   * 1.9. Boosters Panel.
->   * 1.10. Training Zone.
->   * 1.11. Player Profile.
->   * 1.12. Game Settings.
+>   * 1.4. Ítems e Inventario.
+>   * 1.5. School Idol Affinity.
+>   * 1.6. General School Idol List.
+>   * 1.7. Outfits and Wallpapers Shop.
+>   * 1.8. Live Shows.
+>   * 1.9. Live Show Formation/Strategy.
+>   * 1.10. Boosters Panel.
+>   * 1.11. Training Zone.
+>   * 1.12. Player Profile.
+>   * 1.13. Game Settings.
 
 **2. Live Shows.**
 >
@@ -52,4 +53,5 @@
 
 **3. FAQ.**
 >
->   * Compatible operating systems and minimum hardware requirements.
+>   * 3.1. Compatible operating systems and minimum hardware requirements.
+>   * 3.2. Enabling the "Performance mode" on Windows.
