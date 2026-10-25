@@ -5,7 +5,6 @@
 >   * 1.1. [Navegación en el Menú de Inicio](https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki/ESP1%E2%80%901).
 >   * 1.2. [Reclutamiento de School Idols](https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki/ESP1%E2%80%902).
 >   * 1.3. [Colección del jugador](https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki/ESP1%E2%80%903).
->   * 1.4. Lista general de School Idols.
 >   * 1.5. Tienda de atuendos y fondos de pantalla.
 >   * 1.6. Perfil del jugador.
 >   * 1.7. Ajustes del juego.
