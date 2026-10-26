@@ -1,4 +1,4 @@
-**[Índice en Español]**
+## Índice (Español)
 
 **1. General.**
 >
@@ -22,11 +22,10 @@
 >   * 3.2. Sala de Eventos (Online Asíncrono).
 
 **4. Preguntas frecuentes.**
->   * 4.1. Requisitos mínimos de hardware y OS compatibles.
->   * 4.2. Activación del "Modo Rendimiento" en Windows.
+>   * 4.1. Sección de preguntas frecuentes.
 
 ---
 
-**[English Index]**
+## Index (English)
 
 > *Soon...*
