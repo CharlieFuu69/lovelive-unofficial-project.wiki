@@ -45,7 +45,7 @@ El HUD contiene principalmente estadísticas y botones de acciones generales a m
 
   Este botón abre el Panel de Potenciadores, donde puedes equipar potenciadores de XP (Experiencia) y monedas. Una vez que se equipa un potenciador, este botón se convierte en una cuenta regresiva de 30 minutos, tiempo que dura el efecto de un potenciador en el juego.
 
-> [!NOTE]
+> [!TIP]
 > _Para más detalles, visita la sección **[Gestión > Ítems e Inventario][inventory]** de esta Wiki._
 <br>
 
@@ -119,7 +119,7 @@ Iremos revisando cada uno de estos botones para entender de qué va todo.
 
   En el principio del juego debiste elegir a tu School Idol favorita. Si hiciste eso, entonces te tengo una noticia: puedes incrementar tu afinidad con tu School Idol favorita desde este menú. Si accedes, podrás ver el nivel de afinidad (y su tier), y como si fuera poco, puedes darle regalos o palmaditas en la cabeza para incrementar esta afinidad.
 
-> [!NOTE]
+> [!TIP]
 > _Para más detalles, visita la sección **[Gestión > Afinidad de School Idols][affinity]** de esta Wiki._
 <br>
 
@@ -142,12 +142,12 @@ Iremos revisando cada uno de estos botones para entender de qué va todo.
 
   El botón **"Formación"** te permitirá administrar la formación de Live Shows, ya sea revisar las estadísticas estimadas para un Live Show, reemplazar cartas, o moverlas de slot en la estrategia.
 
-> [!NOTE]
+> [!TIP]
 > _Para más detalles, visita la sección **[Gestión > Formación/Estrategia de Live Shows][formation]** de esta Wiki._
 
   En el caso de que elijas la opción **"Zona de Entrenamiento"**, se abrirá la sección donde puedes hacer que tus School Idols ejecuten una sesión de entrenamiento en diversos entornos, lo que servirá para obtener ítems que te ayudarán a mejorar las estadísticas de tus cartas, o para obtener habilidades y potenciadores.
 
-> [!NOTE]
+> [!TIP]
 > _Para más detalles, visita la sección **[Gestión > Zona de Entrenamiento][training]** de esta Wiki._
 
 ---
