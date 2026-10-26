@@ -11,7 +11,7 @@
 
 **2. Gestión.**
 >   * 2.1. [Ítems e Inventario](https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki/ESP2%E2%80%901).
->   * 2.2. Mejorando las cartas.
+>   * 2.2. [Mejorando las cartas](https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki/ESP2%E2%80%902).
 >   * 2.3. Zona de Entrenamiento.
 >   * 2.4. Afinidad de School Idols.
 >   * 2.5. Panel de Potenciadores.
