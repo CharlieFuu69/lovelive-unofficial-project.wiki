@@ -6,7 +6,7 @@
 >   * 1.2. [Reclutamiento de School Idols](https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki/ESP1%E2%80%902).
 >   * 1.3. [Colección del productor](https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki/ESP1%E2%80%903).
 >   * 1.4. [Tienda de atuendos y fondos de pantalla](https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki/ESP1%E2%80%904)
->   * 1.5. Perfil de productor.
+>   * 1.5. [Perfil de productor](https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki/ESP1%E2%80%905).
 >   * 1.6. Ajustes del juego.
 
 **2. Gestión.**
