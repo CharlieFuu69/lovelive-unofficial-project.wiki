@@ -43,7 +43,7 @@ Para cuando quieras ver qué cartas han llegado en el banner actual, presiona el
 
 En caso de que lo necesites, se muestra por cada carta una proyección del LP activo y LP pasivo hacia el nivel 50 (límite para la clase 0 de la carta).
 
-> [!NOTE]
+> [!TIP]
 > _Para más detalles acerca de lo que es el LP activo y LP pasivo, visita la sección **[Gestión > Formación/Estrategia de Live Shows][formation]** de esta Wiki._
 
 ---
