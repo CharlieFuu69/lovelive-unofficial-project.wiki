@@ -1,4 +1,4 @@
-**[Español]**
+**[Índice en Español]**
 
 **1. General.**
 >
@@ -24,3 +24,9 @@
 **4. Preguntas frecuentes.**
 >   * 4.1. Requisitos mínimos de hardware y OS compatibles.
 >   * 4.2. Activación del "Modo Rendimiento" en Windows.
+
+---
+
+**[English Index]**
+
+> *Soon...*
