@@ -10,7 +10,7 @@
 >   * 1.6. [Configuración del juego](https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki/ESP1%E2%80%906).
 
 **2. Gestión.**
->   * 2.1. Ítems e Inventario.
+>   * 2.1. [Ítems e Inventario](https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki/ESP2%E2%80%901).
 >   * 2.2. Mejorando las cartas.
 >   * 2.3. Zona de Entrenamiento.
 >   * 2.4. Afinidad de School Idols.
