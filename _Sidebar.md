@@ -17,7 +17,7 @@
 >   * 2.5. Panel de Potenciadores.
 >   * 2.6. Formación/Estrategia de Live Shows.
 
-**3. Gameplay.**
+**3. Jugabilidad.**
 >   * 3.1. Live Show (Modo Individual).
 >   * 3.2. Sala de Eventos (Online Asíncrono).
 
