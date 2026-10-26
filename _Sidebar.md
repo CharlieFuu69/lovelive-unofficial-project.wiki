@@ -2,17 +2,17 @@
 
 **1. General.**
 >
->   * 1.1. [Navegación en el Menú de Inicio](https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki/ESP1%E2%80%901).
->   * 1.2. [Reclutamiento de School Idols](https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki/ESP1%E2%80%902).
->   * 1.3. [Colección del productor](https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki/ESP1%E2%80%903).
+>   * 1.1. [Navegación en el Menú de Inicio](https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki/ESP1%E2%80%901)
+>   * 1.2. [Reclutamiento de School Idols](https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki/ESP1%E2%80%902)
+>   * 1.3. [Colección del productor](https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki/ESP1%E2%80%903)
 >   * 1.4. [Tienda de atuendos y fondos de pantalla](https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki/ESP1%E2%80%904)
->   * 1.5. [Perfil de productor](https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki/ESP1%E2%80%905).
->   * 1.6. [Configuración del juego](https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki/ESP1%E2%80%906).
+>   * 1.5. [Perfil de productor](https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki/ESP1%E2%80%905)
+>   * 1.6. [Configuración del juego](https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki/ESP1%E2%80%906)
 
 **2. Gestión.**
->   * 2.1. [Ítems e Inventario](https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki/ESP2%E2%80%901).
->   * 2.2. [Mejorando las cartas](https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki/ESP2%E2%80%902).
->   * 2.3. Zona de Entrenamiento.
+>   * 2.1. [Ítems e Inventario](https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki/ESP2%E2%80%901)
+>   * 2.2. [Mejorando las cartas](https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki/ESP2%E2%80%902)
+>   * 2.3. [Zona de Entrenamiento](https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki/ESP2%E2%80%903)
 >   * 2.4. Afinidad de School Idols.
 >   * 2.5. Panel de Potenciadores.
 >   * 2.6. Formación/Estrategia de Live Shows.
