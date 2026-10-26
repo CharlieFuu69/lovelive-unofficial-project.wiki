@@ -24,7 +24,7 @@ Hay tres tipos de micrófonos:
 | <img width=80% height=80% src="https://github.com/user-attachments/assets/414b9ed3-f9d0-427c-8fb7-508c2dca7f7a" /> | Avanzado | 1000 XP |
 | <img width=80% height=80% src="https://github.com/user-attachments/assets/c5426e3b-e674-4eec-aec4-df25e56b2580" /> | Experto  | 2400 XP |
 
-> [!NOTE]
+> [!TIP]
 > _Para más información sobre incrementar el nivel de las cartas, mira la sección **[Gestión > Mejorando las cartas][cards]**._
 
 ---
@@ -75,9 +75,15 @@ Una de las maneras que permiten incrementar la afinidad con tu School Idol favor
 
 ---
 
-### 5. Cristales para Ascenso de
+### 5. Cristales para Ascenso de Clase
 
+Cuando las School Idols alcanzan el límite de nivel (en el Nivel 50), ese en realidad no es el límite. Una carta puede proyectarse hasta el nivel 300, pero para incrementar los límites necesitas a los **Cristales para Ascenso de Clase**. Estos cristales se obtienen cuando, al reclutar School Idols, te aparecen cartas SR/UR repetidas.
 
+> [!NOTE]
+> _Esto es momentáneo. En el futuro se agregarán más alternativas de obtención de cristales._
+
+> [!TIP]
+> _Para más información sobre el Ascenso de Clase, mira la sección **[Gestión > Mejorando las cartas][cards]**._
 
 ---
 
