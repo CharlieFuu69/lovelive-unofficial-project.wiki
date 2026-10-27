@@ -1,7 +1,7 @@
 <!-- URLs -->
 [inventory]: https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki/ESP2%E2%80%901
-[affinity]: https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki
-[formation]: https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki
+[affinity]: https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki/ESP2%E2%80%904
+[formation]: https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki/ESP2%E2%80%905
 [training]: https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki/ESP2%E2%80%903
 <!-- End URLs -->
 
