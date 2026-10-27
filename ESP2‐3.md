@@ -39,21 +39,133 @@ Para poder dar inicio a una sesión de entrenamiento, se tienen que cumplir esta
 
 ---
 
-### 2. Lista de habilidades y costos de rutinas de entrenamiento.
+### 2. Asignación de habilidades (si es que obtienes alguna en los entrenamientos).
 
-Antes de ir a la parte donde vemos cómo asignar habilidades luego de obtenerlas en un entrenamiento, revisaremos el costo de cada rutina de entrenamiento, y la lista completa de habilidades existentes.
+---
 
-* **2.1. RUTINAS DE ENTRENAMIENTO Y SUS RECOMPENSAS POSIBLES:**
+### 3. Lista de habilidades y costos de rutinas de entrenamiento.
 
-| ID     | Nombre de la rutina  | Costo de monedas |
-|--------|----------------------|------------------|
-| #t0001 | Trotar y Sprint      | 1050             |
-| #t0002 | Entrega de volantes  | 960              |
-| #t0003 | Sesión de Meditación | 1100             |
-| #t0004 | Coreografía          | 1400             |
-| #t0005 | Práctica de canto    | 1000             |
-| #t0006 | Flexiones/Lagartijas | 1400             |
-| #t0007 | Natación             | 1800             |
+Aquí se resume de manera global el costo de cada rutina de entrenamiento, y la lista completa de habilidades que pueden ser obtenidas en una sesión de entrenamiento.
+
+* **3.1. RUTINAS DE ENTRENAMIENTO Y SUS RECOMPENSAS POSIBLES:**
+
+| ID       | Nombre de la rutina  | Costo de monedas |
+|----------|----------------------|------------------|
+| `#t0001` | Trotar y Sprint      | 1050             |
+| `#t0002` | Entrega de volantes  | 960              |
+| `#t0003` | Sesión de Meditación | 1100             |
+| `#t0004` | Coreografía          | 1400             |
+| `#t0005` | Práctica de canto    | 1000             |
+| `#t0006` | Flexiones/Lagartijas | 1400             |
+| `#t0007` | Natación             | 1800             |
+
+* **3.2. HABILIDADES Y SUS CLASES/VARIANTES:**
+  
+  * **3.2.1. Powerful Start:**
+    * **Acción general:** La primera nota acertada por la carta inicia con *n* cantidad de LP.
+    * **Condición general:** En el inicio del Live Show.
+
+    * **Variantes de Clase 1 (C1):**
+      | Variante | LP en la primera nota |
+      |----------|-----------------------|
+      | V1       | 10.000 LP             |
+      | V2       | 20.000 LP             |
+      | V3       | 30.000 LP             |
+      | V4       | 40.000 LP             |
+      | V5       | 60.000 LP             |
+
+    * **Variantes de Clase 2 (C2):**
+      | Variante | LP en la primera nota |
+      |----------|-----------------------|
+      | V1       | 20.000 LP             |
+      | V2       | 40.000 LP             |
+      | V3       | 60.000 LP             |
+      | V4       | 80.000 LP             |
+      | V5       | 100.000 LP            |
+
+    * **Variantes de Clase 3 (C3):**
+      | Variante | LP en la primera nota |
+      |----------|-----------------------|
+      | V1       | 15.000 LP             |
+      | V2       | 50.000 LP             |
+      | V3       | 100.000 LP            |
+      | V4       | 250.000 LP            |
+      | V5       | 500.000 LP            |
+
+
+  * **3.2.2. Combo Effect:**
+
+    * **Variantes de Clase 1 (C1):**
+      * **Acción:** Al activar la habilidad, incrementa en *n* veces el LP para 15 notas.
+      * **Condición:** Cada 20 notas de juicio `PERFECT/GREAT`.
+
+      | Variante | Multiplicador de LP  |
+      |----------|----------------------|
+      | V1       | 1.04x LP             |
+      | V2       | 1.12x LP             |
+      | V3       | 1.25x LP             |
+      | V4       | 1.38x LP             |
+      | V5       | 1.5x LP              |
+
+    * **Variantes de Clase 2 (C2):**
+      * **Acción:** Al activar la habilidad, incrementa en *n* veces el LP para 8 notas.
+      * **Condición:** Cada 30 notas de juicio `PERFECT/GREAT`.
+
+      | Variante | Multiplicador de LP  |
+      |----------|----------------------|
+      | V1       | 1.2x LP              |
+      | V2       | 1.3x LP              |
+      | V3       | 1.4x LP              |
+      | V4       | 1.6x LP              |
+      | V5       | 1.8x LP              |
+
+    * **Variantes de Clase 3 (C3):**
+      * **Acción:** Al activar la habilidad, incrementa en *n* veces el LP para 4 notas.
+      * **Condición:** Cada 40 notas de juicio `PERFECT/GREAT`.
+
+      | Variante | Multiplicador de LP  |
+      |----------|----------------------|
+      | V1       | 1.25x LP             |
+      | V2       | 1.4x LP              |
+      | V3       | 1.55x LP             |
+      | V4       | 1.7x LP              |
+      | V5       | 2x LP                |
+
+  * **3.2.3. Fever Power!:**
+
+    * **Acción general:** Al lograr el objetivo de un FEVER CHALLENGE, incrementa en *n* veces el LP obtenido por la carta durante la fase de FEVER TIME.
+    * **Condición general:** Durante la fase de FEVER TIME.
+
+    * **Variantes de Clase 1 (C1):**
+      | Variante | Multiplicador de LP  |
+      |----------|----------------------|
+      | V1       | 1.04x LP             |
+      | V2       | 1.12x LP             |
+      | V3       | 1.28x LP             |
+      | V4       | 1.45x LP             |
+      | V5       | 1.6x LP              |
+
+    * **Variantes de Clase 2 (C2):**
+      | Variante | Multiplicador de LP  |
+      |----------|----------------------|
+      | V1       | 1.25x LP             |
+      | V2       | 1.4x LP              |
+      | V3       | 1.55x LP             |
+      | V4       | 1.7x LP              |
+      | V5       | 2x LP                |
+
+
+    * **Variantes de Clase 3 (C3):**
+      | Variante | Multiplicador de LP  |
+      |----------|----------------------|
+      | V1       | 1.4x LP              |
+      | V2       | 1.6x LP              |
+      | V3       | 1.8x LP              |
+      | V4       | 2x LP                |
+      | V5       | 2.5x LP              |
+
+> [!TIP]
+> _La probabilidad de obtención de una habilidad se puede ver al seleccionar una rutina en los slots del **"Régimen de Entrenamiento"**. La probabilidad por cada variante se obtiene dividiendo la probabilidad general de la habilidad entre 5 (V1-V5)._
 
 ---
 
