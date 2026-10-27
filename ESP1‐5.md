@@ -1,8 +1,4 @@
 <!-- URLs -->
-[inventory]: https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki
-[affinity]: https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki
-[formation]: https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki
-[training]: https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki
 <!-- End URLs -->
 
 <p align="center">
