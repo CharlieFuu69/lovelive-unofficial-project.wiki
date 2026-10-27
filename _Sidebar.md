@@ -14,7 +14,7 @@
 >   * 2.2. [Mejorando las cartas](https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki/ESP2%E2%80%902)
 >   * 2.3. [Zona de Entrenamiento](https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki/ESP2%E2%80%903)
 >   * 2.4. [Afinidad de School Idols](https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki/ESP2%E2%80%904)
->   * 2.5. Formación/Estrategia de Live Shows
+>   * 2.5. [Formación/Estrategia de Live Shows](https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki/ESP2%E2%80%905)
 
 **3. Jugabilidad.**
 >   * 3.1. Live Shows.
