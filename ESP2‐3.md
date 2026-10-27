@@ -41,6 +41,20 @@ Para poder dar inicio a una sesión de entrenamiento, se tienen que cumplir esta
 
 ### 2. Asignación de habilidades (si es que obtienes alguna en los entrenamientos).
 
+La asignación de habiliades ocurre cuando finaliza la sesión de entrenamiento, y se encuentran una o más habilidades obtenidas. Una vez que aparezca el resumen de recompensas obtenidas, accederás a la pantalla de asignación de habilidades, que se ve exactamente así:
+
+<p align="center">
+    <img width=80% height=80% src="https://github.com/user-attachments/assets/4926ce98-7675-4d3d-b07d-7ae0f782ff96" />
+</p>
+<h6 align="center"> Asignación de habilidades </h6>
+
+El primer paso, es seleccionar la carta a la que quieres aplicar una habilidad. Cuando selecciones la miniatura de la carta objetivo, aparecerá en el área **"CARTA A MODIFICAR"**. Cualquier habilidad que sea seleccionada de la lista, será preasignada a la carta actual.
+
+Justo debajo de la miniatura verás una comparativa entre la habilidad que ya posee la carta, versus la habilidad que se aplicará al confirmar los cambios. Si presionas **"Confirmar asignación"**, se te mostrará por última vez y en detalle, los cambios que tendrá una o más cartas que hayas querido modificar.
+
+> [!WARNING]
+> _Si presionas el botón **"Omitir asignación"**, todas las habilidades que hayas obtenido en esa sesión de entrenamiento se perderán._
+
 ---
 
 ### 3. Lista de habilidades y costos de rutinas de entrenamiento.
