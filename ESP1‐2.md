@@ -62,7 +62,7 @@ La **probabilidad general** indica cuál es la proporción probable para cada ra
 
 ### 3. ¿Y luego? ¿Qué ocurre al obtener las cartas?
 
-Cuando ejecutas un reclutamiento, el juego sabe que has obtenido una carta nueva o si ya has obtenido una carta. Cuando obtengas cartas repetidas que sean de rarezas SR y UR, entonces se te recompensará con cristales de la School Idol asociada a la carta, de la siguiente manera:
+Cuando ejecutas un reclutamiento, el juego sabe que has obtenido una carta nueva o si ya has obtenido una carta ya existente en tu historial (incluso si las has reciclado). Cuando obtengas cartas repetidas que sean de rarezas SR y UR, entonces se te recompensará con cristales de la School Idol asociada a la carta, de la siguiente manera:
 
 | Rareza de la carta repetida | Cristales de School Idols recompensadas |
 |-----------------------------|-----------------------------------------|
