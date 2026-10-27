@@ -1,5 +1,4 @@
 <!-- URLs -->
-[formation]: https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki
 <!-- End URLs -->
 
 <p align="center">
@@ -90,8 +89,6 @@ Desde este lugar puedes cambiar el atuendo de la Idol seleccionada, y también p
 
 > [!WARNING]
 > _Mucha precaución al cambiar de School Idol favorita. Si decides cambiar, todo el progreso que llevabas con la Idol anterior será eliminado de manera irreversible, y empezarás desde cero con la nueva Idol favorita. Toma la decisión con detenimiento antes de actuar._
-
-
 
 ---
 
