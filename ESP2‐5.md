@@ -56,7 +56,7 @@ La formación no consiste en solo agregar cartas para llenar todos los slots. Lo
 ### 2. ¿Qué ocurre con la Estrategia Activa en un Live Show?
 
 <p align="center">
-    <img height=350 src="https://github.com/user-attachments/assets/4e7b5629-fd33-457b-a9a4-75b89c546cbc" />
+    <img height=350 src="https://github.com/user-attachments/assets/83d3b8de-11d2-4d17-a301-dfdeb953f7eb" />
 </p>
 <h6 align="center"> Visor de estrategia activa en la UI de un Live Show </h6>
 
