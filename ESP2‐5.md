@@ -1,5 +1,4 @@
 <!-- URLs -->
-[cards]: https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki
 <!-- End URLs -->
 
 <p align="center">
