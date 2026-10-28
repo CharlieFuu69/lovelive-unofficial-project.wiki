@@ -17,7 +17,7 @@
 >   * 2.5. [Formación/Estrategia de Live Shows](https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki/ESP2%E2%80%905)
 
 **3. Jugabilidad.**
->   * 3.1. Live Shows.
+>   * 3.1. [Live Shows](https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki/ESP3%E2%80%901)
 
 **4. Preguntas frecuentes.**
 >   * 4.1. Sección de preguntas frecuentes.
