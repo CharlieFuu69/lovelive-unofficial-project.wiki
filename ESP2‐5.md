@@ -45,6 +45,7 @@ La formación no consiste en solo agregar cartas para llenar todos los slots. Lo
 
   La **Estrategia Pasiva** representa al grupo de cartas de la formación que, en lugar de generar el LP durante un Live Show, en su lugar le generan un bonus extra de LP individual a cada carta perteneciente a la **Estrategia Activa**. Este bonus corresponde al **"Poder de Estrategia Pasiva"**, y se obtiene calculando la media entre los LP pasivos de estas 6 cartas. Dicho cálculo se ve reflejado debajo de las cartas de **Estrategia Activa** con un número de color verde (con una flecha hacia arriba).
 
+<br>
 
 * **1.3. OTROS BONUS:**
   
@@ -52,7 +53,17 @@ La formación no consiste en solo agregar cartas para llenar todos los slots. Lo
 
 ---
 
-### 2. Funcionamiento de la Estrategia Activa en un Live Show.
+### 2. ¿Qué ocurre con la Estrategia Activa en un Live Show?
+
+<p align="center">
+    <img height=350 src="https://github.com/user-attachments/assets/4e7b5629-fd33-457b-a9a4-75b89c546cbc" />
+</p>
+<h6 align="center"> Visor de estrategia activa en la UI de un Live Show </h6>
+
+Dentro de un Live Show se puede apreciar el comportamiento de la Estrategia Activa en tiempo real. ¿Cómo funciona? Las cartas van tomando un turno por cada nota que tocas durante un Live Show, y con ello, el LP activo de la carta del turno actual es el que se suma constantemente al LP general del Live Show.
+
+> [!NOTE]
+> _Si las cartas poseen habilidades, estas pueden afectar a la cantidad de LP que la carta entrega al Live Show en el caso de que se disparen por alguna condición._
 
 ---
 
