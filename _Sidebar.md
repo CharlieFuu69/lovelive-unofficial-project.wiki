@@ -26,7 +26,7 @@
 ## Index (English)
 
 **1. General.**
->   * 1.1. [Start Menu Navigation](https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki/ENG1%E2%80%901)
+>   * 1.1. [Home Menu Navigation](https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki/ENG1%E2%80%901)
 >   * 1.2. [School Idol Recruitment](https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki/ENG1%E2%80%902)
 >   * 1.3. [Producer Collection](https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki/ENG1%E2%80%903)
 >   * 1.4. [Outfits and Wallpaper Shop](https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki/ENG1%E2%80%904)
