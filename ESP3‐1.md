@@ -62,6 +62,22 @@ El juego de ritmo consiste en beatmaps con 2 carriles de notas. La UI puede tene
 
   Cuando se dispara una habilidad, esta se muestra al costado izquierdo de la interfaz. Si la habilidad se aplica a un rango específico de notas, se podrá ver el progreso de la habilidad hasta que deje de tener efecto.
 
+<br>
+
+Otra cosa que notaremos en la UI, es que las notas tienen colores distintos. En este caso, cada color en una nota simboliza lo siguiente:
+
+| Nota en la cascada | Tipo de nota |
+|--------------------|--------------|
+| <img height="90" src="https://github.com/user-attachments/assets/6c775af2-dabe-4a11-bd31-14e0815c27b9" /> | TAP (Nota de toque único)       |
+| <img height="90" src="https://github.com/user-attachments/assets/81c5e097-5165-4be0-99de-aad0c12560ae" /> | SYNC (Nota de toque simultáneo) |
+
+Para el caso de las notas de tipo `SYNC`, además de su color, se pueden distinguir del resto porque también poseen una línea que las une, señalando que deben tocarse ambas teclas de los carriles al mismo tiempo:
+
+<p align="center">
+    <img width=80% height=80% src="https://github.com/user-attachments/assets/82ad3498-03d8-4fd6-a5b2-f3de912c67a4" />
+</p>
+<h6 align="center"> UI de Live Show </h6>
+
 ---
 
 ### 2. Consejos para jugar un Live Show.
