@@ -20,7 +20,7 @@
 >   * 3.1. [Live Shows](https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki/ESP3%E2%80%901)
 
 **4. Preguntas frecuentes.**
->   * 4.1. Plataformas compatibles y requisitos mínimos.
+>   * 4.1. [Plataformas compatibles y requisitos mínimos](https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki/ESP4%E2%80%901)
 
 ---
 
