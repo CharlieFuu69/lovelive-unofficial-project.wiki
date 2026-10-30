@@ -35,7 +35,7 @@
 
 **2. Management.**
 >   * 2.1. [Items and Inventory](https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki/ENG2%E2%80%901)
->   * 2.2. [Improving cards](https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki/ENG2%E2%80%902)
+>   * 2.2. [Upgrading cards](https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki/ENG2%E2%80%902)
 >   * 2.3. [Training Zone](https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki/ENG2%E2%80%903)
 >   * 2.4. [School Idol affinity](https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki/ENG2%E2%80%904)
 >   * 2.5. [Live Show Formation/Strategy](https://github.com/CharlieFuu69/lovelive-unofficial-project/wiki/ENG2%E2%80%905)
