@@ -16,7 +16,7 @@ The game's Home Menu is where you can customize wallpapers and School Idol outfi
 <p align="center">
     <img width=80% height=80% src="https://github.com/user-attachments/assets/ca02b9e1-3c7d-424b-896d-7c542ce32a81" />
 </p>
-<h6 align="center">Home Menu view</h6>
+<h6 align="center">Home screen view</h6>
 
 This part of the game consists of the HUD showing your account's overall progress, a context-menu button, COMM (the game's news bulletin), a phone where you can access the other game features (including Gameplay), and, of course, your favorite School Idol on screen. Both the wallpaper and your favorite School Idol's outfit can be customized.
 
@@ -91,9 +91,9 @@ Let's go through these buttons to see what each one does.
 
 <br>
 
-* **2.2. SCOUT:**
+* **2.2. RECRUITMENT:**
 
-  This button opens the School Idol scouting menu (in short, the "Gacha"). This is where you obtain the cards you need to build a Live Show formation.
+  This button opens the School Idol Recruitment menu (in short, the "Gacha"). This is where you obtain the cards you need to build a Live Show formation.
 
 > [!IMPORTANT]
 > _An Internet connection is required to access this section so the game can check whether updates are available._
